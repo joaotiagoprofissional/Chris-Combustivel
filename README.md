@@ -1,73 +1,102 @@
-# React + TypeScript + Vite
+## 📄 README.md
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+```md
+# 🚗 Calculadora de Combustíveis
+## 📌 Sobre o Projeto
 
-Currently, two official plugins are available:
+A **Calculadora de Combustíveis** é uma aplicação simples desenvolvida com **React + TypeScript** que ajuda o usuário a decidir qual combustível é mais vantajoso: **Álcool ou Gasolina**.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Apesar de ser um projeto simples, ele foi construído utilizando boas práticas e diversos recursos do **TypeScript**, garantindo tipagem forte, segurança e melhor manutenção do código.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Funcionalidades
 
-## Expanding the ESLint configuration
+- ✅ Cálculo automático da melhor opção de combustível
+- ✅ Validação de inputs
+- ✅ Formatação de valores em moeda brasileira (R$)
+- ✅ Interface simples e intuitiva
+- ✅ Uso de tipagem com TypeScript
+- ✅ Manipulação de estado com React Hooks
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+---
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 🧠 Regra de Negócio
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+A lógica utilizada é:
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+- Se o resultado de `(álcool / gasolina) ≤ 0.7` → **Compensa usar Álcool**
+- Caso contrário → **Compensa usar Gasolina**
+
+---
+
+## 🛠️ Tecnologias Utilizadas
+
+- React
+- TypeScript
+- CSS3
+- Vite (ou Create React App, se for o seu caso)
+
+---
+
+## 📂 Estrutura do Projeto
+
+src
+├── assets
+│   └── print.jpg
+├── App.tsx
+├── app.css
+└── main.tsx
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## ▶️ Como Executar o Projeto
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+```bash
+# Clone o repositório
+git clone https://github.com/seu-usuario/seu-repo.git
+
+# Acesse a pasta
+cd seu-repo
+
+# Instale as dependências
+npm install
+
+# Execute o projeto
+npm run dev
+````
+
+---
+
+## 💡 Aprendizados
+
+Este projeto aborda conceitos importantes como:
+
+* Tipagem com `useState`
+* Manipulação de formulários no React
+* Conversão de tipos (`string` → `number`)
+* Boas práticas com TypeScript
+* Condicionais e regras de negócio
+
+---
+
+## 📷 Preview
+
+A interface do sistema:
+
+![Tela do Projeto](./assets/print.jpg)
+
+---
+
+## 📌 Considerações Finais
+
+Este é um projeto simples, porém com uma base sólida em **TypeScript**, ideal para quem está aprendendo React com tipagem e quer evoluir para projetos mais robustos.
+
+---
+
+## 👨‍💻 Autor
+
+João Tiago Desenvolvedor Front-End 🚀
+
+
